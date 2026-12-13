@@ -17,7 +17,7 @@ The study reconstructs the CME Globex limit order book for the 100-oz gold contr
 ## What is not here
 
 - **Market data.** The MBO files are licensed from Databento (GLBX.MDP3) and cannot be redistributed. Nothing in this repository contains raw or reconstructable market data.
-- **The full research pipeline** (book reconstruction, decision events, feature construction, network training and the account replay). It currently lives in a separate repository and will be added before the paper is submitted.
+- **The full research pipeline** (book reconstruction, decision events, feature construction, network training and the account replay). It is available from the corresponding author on reasonable request.
 
 ## Reproducing the statistics
 
